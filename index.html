@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>app cours</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+  <meta name="theme-color" content="#111827" />
+</head>
+<body>
+  <header>
+    <h1>📚 app cours</h1>
+    <button id="btn-add-subject">+ Matière</button>
+  </header>
+
+  <main>
+    <section id="view-subjects">
+      <h2>Mes matières</h2>
+      <div id="subjects-list" class="grid"></div>
+    </section>
+
+    <section id="view-pages" class="hidden">
+      <div class="toolbar">
+        <button id="btn-back">← Retour</button>
+        <h2 id="current-subject-title"></h2>
+      </div>
+
+      <label class="upload-btn">
+        + Ajouter une photo / scan / PDF
+        <input type="file" id="file-input" accept="image/*,application/pdf" capture="environment" multiple hidden />
+      </label>
+
+      <div id="pages-list" class="pages-grid"></div>
+    </section>
+  </main>
+
+  <div id="viewer" class="viewer hidden">
+    <button id="btn-close-viewer">✕ Fermer</button>
+    <div id="viewer-content"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
